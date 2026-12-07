@@ -116,7 +116,6 @@ Open the Hosted Feature Layer item and inspect:
 - **Visualization** – default representation,
 - **Settings** – editing, export and other layer capabilities.
 
-
 # ArcGIS Vector Tile Style Editor
 
 A **basemap** provides geographic context for thematic information. In web cartography, the basemap should support the thematic layers rather than compete with them visually.
@@ -145,7 +144,6 @@ Save the resulting style to your ArcGIS Online content.
 
 ???+ question "Cartographic decision"
     Which basemap elements are essential for interpreting the spatial distribution of natural hazards, and which can be visually suppressed or removed?
-
 
 # Web Map
 
@@ -208,7 +206,6 @@ Natural Hazard Events Through Time
 ???+ note-fg-color "Numeric slider vs. time slider"
     The Slider template can animate data using a **numeric field in one or more layers**. Using the numeric year attribute avoids the need to construct complete date values for historical records where month or day may be unknown.
 
-
 # ArcGIS StoryMap
 
 The Instant App provides an **exploratory view** of the full dataset. We will now complement it with a **curated narrative** highlighting selected major events.
@@ -262,7 +259,6 @@ At the end of the practical, you should have the following ArcGIS Online items:
     **NOAA application Views → custom VTSE basemap → Web Map → Slider Instant App → StoryMap**
 
     The same Web Map and data will be reused in the next practical when creating an **Experience Builder application** and an **ArcGIS Dashboard**.
-
 
 # Advanced pop-ups
 
@@ -543,7 +539,6 @@ The essential configuration usually persists, but individual applications may re
     - at least one Arcade content element.
 
     You do not need to configure all three layers identically. Choose the pop-up design according to the attributes and purpose of each dataset.
-
 
 # ArcGIS Dashboards
 
@@ -972,7 +967,6 @@ Web Map
 
 The important principle is that a web mapping application is not only a collection of visual elements. The elements should be selected and connected according to the **questions the user needs to answer**.
 
-
 # ArcGIS Experience Builder
 
 In this practical, we will use the same NOAA natural hazard data and Web Map from the previous sessions to create a more flexible **map exploration application** in ArcGIS Experience Builder.
@@ -1271,7 +1265,6 @@ Try several threshold values, for example:
 ```
 
 Observe how the same user input filters **Earthquake Events, Tsunami Events and Volcano Events simultaneously**.
-
 
 ## Query widget
 
